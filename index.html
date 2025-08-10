@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vel Xerox - Home</title>
+    <style>
+        /* Reset & Base */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #f9f9f9; color: #333; }
+        a { text-decoration: none; }
+
+        /* Header */
+        header {
+            background: linear-gradient(90deg, #4b6cb7, #182848);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+        header h1 { font-size: 1.8rem; letter-spacing: 1px; }
+        nav a {
+            color: white;
+            margin-left: 1.2rem;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        nav a:hover { color: #ffd700; }
+
+        /* Hero Section */
+        .hero {
+            padding: 4rem 2rem;
+            text-align: center;
+            background: #eef2f3;
+            animation: fadeIn 1.5s ease;
+        }
+        .hero h2 { font-size: 2.5rem; margin-bottom: 1rem; color: #182848; }
+        .hero p { font-size: 1.1rem; max-width: 700px; margin: auto; color: #555; margin-bottom: 2rem; }
+        .btn {
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(90deg, #4b6cb7, #182848);
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn:hover { background: linear-gradient(90deg, #182848, #4b6cb7); transform: scale(1.05); }
+
+        /* Services Section */
+        .services {
+            padding: 3rem 2rem;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .services h3 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #182848;
+            font-size: 2rem;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        .service {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .service:hover { transform: translateY(-5px); }
+        .service h4 { color: #4b6cb7; margin-bottom: 1rem; }
+        .service p { color: #555; font-size: 0.95rem; }
+
+        /* Footer */
+        footer {
+            background: #182848;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+            margin-top: 3rem;
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Vel Xerox</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+            <a href="order.html">Place Order</a>
+            <a href="track.html">Track Order</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Fast, Reliable, and Affordable Printing Solutions</h2>
+        <p>At Vel Xerox, we provide premium printing, scanning, and photocopy services tailored to your needs. Order online, track your job, and get it delivered hassle-free.</p>
+        <a href="order.html"><button class="btn">Place Your Order Now</button></a>
+    </section>
+
+    <section class="services">
+        <h3>Our Featured Services</h3>
+        <div class="service-grid">
+            <div class="service">
+                <h4>Photocopy & Printing</h4>
+                <p>High-quality Xerox and printing services with clear, sharp results for all your documents.</p>
+            </div>
+            <div class="service">
+                <h4>Scanning & Email</h4>
+                <p>Scan documents and send them directly to your email in seconds.</p>
+            </div>
+            <div class="service">
+                <h4>Lamination</h4>
+                <p>Protect your important documents with professional lamination.</p>
+            </div>
+            <div class="service">
+                <h4>Binding</h4>
+                <p>Perfect binding for projects, reports, and booklets at an affordable price.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Vel Xerox. All rights reserved.
+    </footer>
+</body>
+</html>
